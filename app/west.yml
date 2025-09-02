@@ -4,10 +4,13 @@ manifest:
       url-base: https://github.com/zephyrproject-rtos
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: ae
+      url-base: https://github.com/ArtfulElectronics
   projects:
-    - name: zephyr
-      remote: zmkfirmware
-      revision: v3.5.0+zmk-fixes
+    - name: zmk-zephyr
+      remote: ae
+      path: zephyr
+      revision: v3.5.0+zmk-fixes+ae
       clone-depth: 1
       import:
         name-blocklist:
